@@ -4,9 +4,9 @@
 
 ## Páginas
 
-- [Início](https://juhcardosonaildesign.pages.dev/): apresentação, serviços, fotos de trabalhos reais e perguntas frequentes.
-- [Serviços](https://juhcardosonaildesign.pages.dev/servicos.html): alongamento em gel, manutenção, banho em gel, esmaltação em gel e nail art em Carapicuíba.
-- [Sobre](https://juhcardosonaildesign.pages.dev/sobre.html): quem é a Juh Cardoso e como ela trabalha.
-- [Contato](https://juhcardosonaildesign.pages.dev/contato.html): como agendar pela DM do Instagram e o que mandar na mensagem.
-- [Privacidade](https://juhcardosonaildesign.pages.dev/privacidade.html)
-- [Termos](https://juhcardosonaildesign.pages.dev/termos.html)
+- [Início](https://studiojuhcardoso.pages.dev/): apresentação, serviços, fotos de trabalhos reais e perguntas frequentes.
+- [Serviços](https://studiojuhcardoso.pages.dev/servicos.html): alongamento em gel, manutenção, banho em gel, esmaltação em gel e nail art em Carapicuíba.
+- [Sobre](https://studiojuhcardoso.pages.dev/sobre.html): quem é a Juh Cardoso e como ela trabalha.
+- [Contato](https://studiojuhcardoso.pages.dev/contato.html): como agendar pela DM do Instagram e o que mandar na mensagem.
+- [Privacidade](https://studiojuhcardoso.pages.dev/privacidade.html)
+- [Termos](https://studiojuhcardoso.pages.dev/termos.html)

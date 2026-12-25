@@ -1,0 +1,1 @@
+(function(){if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;document.documentElement.classList.add("anim-pendente");window.__animSeguranca=setTimeout(function(){document.documentElement.classList.remove("anim-pendente")},8000)})();
